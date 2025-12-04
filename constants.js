@@ -4,11 +4,11 @@ export const CATEGORIES = [
   { label: 'Proje', value: 'proje', color: '#FFE66D', icon: '🎯' },
   { label: 'Kitap Okuma', value: 'kitap', color: '#95E1D3', icon: '📖' },
   { label: 'Diğer', value: 'diger', color: '#A8E6CF', icon: '✨' },
-];
-
-export const DEFAULT_DURATION = 25; // dakika
-
-export const COLORS = {
+  ];
+  
+  export const DEFAULT_DURATION = 25; // dakika
+  
+  export const COLORS = {
   primary: '#6366F1',
   secondary: '#8B5CF6',
   success: '#10B981',
@@ -18,4 +18,4 @@ export const COLORS = {
   light: '#F3F4F6',
   white: '#FFFFFF',
   gray: '#6B7280',
-};
+  };
